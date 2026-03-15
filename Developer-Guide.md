@@ -1,5 +1,3 @@
-# Developer Guide
-
 This guide will teach you everything you need to integrate your mod into EIV.
 
 ## Adding the depedency
