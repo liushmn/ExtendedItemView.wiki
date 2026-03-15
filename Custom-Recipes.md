@@ -192,3 +192,9 @@ public class EivIntegration implements IExtendedItemViewIntegration {
 
 Recipe providers registered by `ItemView.addRecipeProvider();` are used by the server recipe manager to maintain and update the recipe cache.
 Whenever there is an update, the client is informed about the update and the mod recipe wrappers registered by `ItemView.registerRecipeWrapper();` are used to convert incoming server recipes into displayable view-recipes.
+
+## Conclusion
+
+And there you go! Just reproduce these steps for each of your recipe types and you'll be fine.
+Note: You can always look at EIV's builtin code, to see how everything works in practice.
+If you now want to create item-transfer functionality, read the next section.
