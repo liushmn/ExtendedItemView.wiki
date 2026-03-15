@@ -41,3 +41,38 @@ To enable recipe-share you first need to override some methods in your instance 
 
 ## Adjusting the recipe
 
+After modifying the recipe type you need to do some stuff in your instance of `IEivViewRecipe` before things can work perfectly.
+
+```java
+
+    @Override
+    public void renderChatRecipeBackground(RecipeChatEmbedding.ChatRecipeRenderer renderer, GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
+
+        // Do some background rendering here (most of the time the default method should be enough)
+
+    }
+
+    @Override
+    public void renderRecipeInChat(RecipeChatEmbedding.ChatRecipeRenderer renderer, GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTicks) {
+        // Do some rendering here
+        // IMPORTANT: Use the rendering methods of the provided ChatRecipeRenderer if possible since correct alpha rendering is only done via these methods
+    }
+
+
+    @Override
+    public int getSenderXPosition() {
+        return x; // Here you can modify the X-Position of the sender string
+    }
+
+    @Override
+    public int getSenderYPosition() {
+        return y; // Here you can modify the Y-Position of the sender string
+    }
+
+    @Override
+    public IEivViewRecipe asChatCopy() {
+        return new YourCustomRecipe(); // The only required method: You need to implement a copy method, so the chat recipe can be added correctly
+                                       // Use builtin copy methods of SlotContent, AnimationTickers, etc... when you need to copy them
+    }
+
+```
