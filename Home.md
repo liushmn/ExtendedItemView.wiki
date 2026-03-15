@@ -19,4 +19,4 @@ Currently supported functions are:
 
 **NOTE: _Must be installed on both the client and server_**
 
-You are a mod author and want to integrate your mod into the EIV ecosystem? Then checkout the Developer Guide!
+You are a mod author and want to integrate your mod into the EIV ecosystem? Then checkout the [Developer Guide](https://github.com/liushmn/ExtendedItemView/wiki/Developer-Guide)!
