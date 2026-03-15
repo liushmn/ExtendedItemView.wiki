@@ -23,3 +23,12 @@ If there is a slot that should not tick independantly you can bind it as a depen
 
 The method requires an integer supplier which tells the `SlotContent` at which position it is currently ticking.
 In this case we are using the current index of `this.input` as the the index for `this.input2`. So they are always synchronized.
+
+### Stack-Sensitives
+
+Stack-Sensitives are "item-variants" that only differ in their itemstacks' components.<br>
+Vanilla examples are: _Enchanted Books, Potions, Tipped Arrows..._<br>
+<br>
+If you want to add your own "item-variants" to the ItemView-overlay simply call `ItemView.addStackSensitive();` in a reload callback (`ItemView.addReloadCallback();`).<br>
+<br>
+You can also exclude items from the overlay by calling `ItemView.excludeItem();` This method does not need to be called in a reload callback, since it's only client-side.
