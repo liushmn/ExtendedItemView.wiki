@@ -65,3 +65,12 @@ Don't forget to add it as an entrypoint to your mod
 eiv="de.you.modid.eiv.EivIntegration"
 # ...
 ```
+
+## General hints
+
+The `ItemView` class is the main API class for EIV, so you can always look in there if you wonder whether something can be realized with EIV or not (yet).<br>
+It is also recommended to look into the github repo's code before opening an issue, since many things are explained by code comments.<br>
+<br>
+If you still have questions, you can always contact me via [Discord](https://discord.gg/vDuYhAAamG)<br>
+<br>
+Have fun modding!
